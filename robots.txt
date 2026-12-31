@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moneywalachart.github.io/sitemap.xml
